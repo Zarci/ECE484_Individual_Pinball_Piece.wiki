@@ -24,6 +24,6 @@ The LCD will display the player's score, which will be affected by the following
   - Score a goal
 
 # Theme
-  - The play area will be painted Green(like grass) and a goalie box & penalty box will be denoted with white paint marker lines
+  - The play area will be painted green (like grass) and a goalie box & penalty box will be denoted with white paint marker lines
   - the flippers will be redesigned as "cleats" and 3D printed for strength
     
