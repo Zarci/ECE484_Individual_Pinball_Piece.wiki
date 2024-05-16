@@ -52,9 +52,10 @@ When testing this system, I found that the belt's stepper motor would slowly los
 ![b2](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/assets/26750211/5b1ab199-73df-44bd-a77a-e1b849bee0ea)
 
 ## Images Of the complete project
+
 <p align="center">
-![front](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/assets/26750211/c20e5b7a-0b0e-4460-8771-d26843a533bc)
-![back](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/assets/26750211/d4983d7d-a5e4-41a5-ac54-2d2dbc961ec8)
+<img src="https://github.com/Zarci/ECE484_Individual_Pinball_Piece/assets/26750211/c20e5b7a-0b0e-4460-8771-d26843a533bc" height=35% width=35%>
+<img src="https://github.com/Zarci/ECE484_Individual_Pinball_Piece/assets/26750211/d4983d7d-a5e4-41a5-ac54-2d2dbc961ec8" height=35% width=35%>
 </p>
 
 ## Videos
