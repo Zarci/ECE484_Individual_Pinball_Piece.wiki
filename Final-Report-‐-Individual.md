@@ -45,7 +45,7 @@ Guide Bracket - Prevents the servo from twisting and falling when the Field is f
 
 I knew I needed the belts to be taught, contributing to the servo gantry tracking straight like previously mentioned. I used a spring on the belt to help do this, but my old design for the Belt Track system kept bending. 3D printing became too malleable and unreliable after many uses. Below is an image of the first iteration of the design. Adding a wall that opposed these forces at 90 degrees to help prevent it from bending while also acting as a mounting point.
 
-![beltPlate1 v2](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/assets/26750211/5cf76579-4a70-4087-88e3-b2b7a7d8ff18)
+![beltPlate1 v2](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/assets/26750211/c69fa5d9-a4cd-41e0-b8d9-f7f1b57dbcab)
 
 When testing this system, I found that the belt's stepper motor would slowly lose its positioning over time. This wouldn't work for our design because we didn't want to run into a situation where the "player(s)" would run into the limits of the cutout slot and bind up the stepper motor. I had the idea of adding a limit switch to one of the sides of the slot; this way, we could detect when the servo ran into it (pressing it like a button), setting that position as zero. Then, since the distance to the other side (delta) was always the same, that delta could become a hard-coded value (in steps).
 
@@ -54,8 +54,7 @@ When testing this system, I found that the belt's stepper motor would slowly los
 
 ## Images Of the complete project
 
-![front](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/assets/26750211/c20e5b7a-0b0e-4460-8771-d26843a533bc)
-![back](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/assets/26750211/d4983d7d-a5e4-41a5-ac54-2d2dbc961ec8)
+![front](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/assets/26750211/c20e5b7a-0b0e-4460-8771-d26843a533bc)![back](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/assets/26750211/d4983d7d-a5e4-41a5-ac54-2d2dbc961ec8)
 
 ## Videos
  
