@@ -31,7 +31,7 @@ Alongside all of this, I was designing the belt/track system that would reciproc
 
 ![belt plate_annotated](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/assets/26750211/c4afc376-08eb-4443-9cf2-3f6d82795d15)
 
-Attached to the belt is a bracket that holds a servo. When rotated 90 degrees, the servo moves a flagpole-shaped piece of wood through the cutout slot and onto the play area. In the image below, notice how there is a linear slot on this bracket for the guide rail, so the "player" only moves in a straight line, preventing binding on the slot that is cut out of the play area.
+Attached to the belt is a bracket that holds a servo. When rotated 90 degrees, the servo moves a flagpole-shaped piece of wood through the cutout slot and onto the play area. In the image below, notice how this bracket has a linear slot for the guide rail, so the "player" only moves in a straight line, preventing binding on the slot that is cut out of the play area.
 
 ![servomount v2](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/assets/26750211/a71bf64b-e4d2-4d00-8919-b2d8d15dd236)
 
@@ -51,11 +51,12 @@ When testing this system, I found that the belt's stepper motor would slowly los
 
 ![b2](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/assets/26750211/5b1ab199-73df-44bd-a77a-e1b849bee0ea)
 
-
 ## Images Of the complete project
-
-![front](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/assets/26750211/c20e5b7a-0b0e-4460-8771-d26843a533bc)![back](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/assets/26750211/d4983d7d-a5e4-41a5-ac54-2d2dbc961ec8)
+<p align="center">
+![front](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/assets/26750211/c20e5b7a-0b0e-4460-8771-d26843a533bc)
+![back](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/assets/26750211/d4983d7d-a5e4-41a5-ac54-2d2dbc961ec8)
+</p>
 
 ## Videos
- 
 
+Playtesting video link: [YouTube](https://youtube.com/shorts/tVgKVRZMOPc?si=fFl94mLsOUrwa46M)
