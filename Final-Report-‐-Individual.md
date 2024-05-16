@@ -18,7 +18,7 @@ Our idea for the play area was to build a 'pop-up' reciprocating mechanism that 
 
 ![flipup_graphic](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/assets/26750211/6c0e9445-be05-4c46-8104-b0aefdbc5226)
 
-Before I can begin describing how I designed those to work, I must start when I decided to move away from a cardboard play area and laser-cut a stronger one out of maple plywood. To do this, I had to design a DXF with the exact dimensions of the original cardboard play area. You can find this file [here](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/blob/main/Design%20Files/pinball_playarea.dxf).
+Before describing how I designed those to work, I must start with when I decided to move away from a cardboard play area and laser-cut a stronger one out of maple plywood. To do this, I had to design a DXF with the exact dimensions of the original cardboard play area. You can find this file [here](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/blob/main/Design%20Files/pinball_playarea.dxf).
 
 ![image](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/assets/26750211/0e1fc9c7-0ef4-4286-81b3-3e80c5c52f6a)
 
