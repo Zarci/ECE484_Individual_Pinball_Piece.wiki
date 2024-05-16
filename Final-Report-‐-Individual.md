@@ -27,30 +27,35 @@ appropriate distances from the goal they should be placed so the difficulty was 
 
 ![laser-cut](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/assets/26750211/a0854ee6-3f83-4862-9ad1-caaf72695972)
 
-Alongside all of this, I was designing the belt/track system that would reciprocate the player gantry along a predetermined path. This system needed a case that could be attached to the underside of the playfield; I designed this in AutoCAD to be 3D printed. This system had a synchronous timing belt that wrapped around two timing pulleys, one attached to a stepper motor, so we could have precise control over the defender's movements.
+Alongside all of this, I was designing the belt/track system that would reciprocate the player gantry along a predetermined path. This system needed a case that could be attached to the underside of the playfield; I designed this in AutoCAD to be 3D printed. This system had a synchronous timing belt wrapped around two timing pulleys, one attached to a stepper motor so that we could have precise control over the defender's movements.
 
 ![belt plate_annotated](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/assets/26750211/c4afc376-08eb-4443-9cf2-3f6d82795d15)
 
-Attached to the belt is a bracket that holds a servo. When rotated 90 degrees, the servo moves a flagpole-shaped piece of wood through the cutout slot and onto the play area. In the image below notice how there is a linear slot on this bracket for the guide rail so the "player" only moves in a stright line, preventing binding on the slot that is cut out of the play area.
+Attached to the belt is a bracket that holds a servo. When rotated 90 degrees, the servo moves a flagpole-shaped piece of wood through the cutout slot and onto the play area. In the image below, notice how there is a linear slot on this bracket for the guide rail, so the "player" only moves in a straight line, preventing binding on the slot that is cut out of the play area.
 
-![belt plate_annotated](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/assets/26750211/b16fb2ef-d8a9-4168-9cba-b64b72378b6f)
+![servomount v2](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/assets/26750211/a71bf64b-e4d2-4d00-8919-b2d8d15dd236)
 
 Guide Rail
 
 ![guiderail v2](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/assets/26750211/049fdbbf-31d0-467a-b381-69dc49212d27)
 
-Guide Bracket - Prevents the servo from twisting and falling down when the Field is flipped over.
+Guide Bracket - Prevents the servo from twisting and falling when the Field is flipped over.
 
 ![guideBracket v3](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/assets/26750211/7f6cba59-5b7a-4710-a475-21e6eb859afe)
 
-I knew that I needed the belt's to be taught, contributing to the servo gantry tracking straight like previously mentioned. I used a spring on the belt to help do this, but my old design for the Belt Track system kept bending. The 3D-Printed became to maluable and unrealable after many uses. Below is an image of the first iteration of the design. By adding a wall that opposed these forces at 90 degrees to help prevent it bending while also acting as a mounting point.
+I knew I needed the belts to be taught, contributing to the servo gantry tracking straight like previously mentioned. I used a spring on the belt to help do this, but my old design for the Belt Track system kept bending. 3D printing became too malleable and unreliable after many uses. Below is an image of the first iteration of the design. Adding a wall that opposed these forces at 90 degrees to help prevent it from bending while also acting as a mounting point.
 
 ![beltPlate1 v2](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/assets/26750211/5cf76579-4a70-4087-88e3-b2b7a7d8ff18)
 
+When testing this system, I found that the belt's stepper motor would slowly lose its positioning over time. This wouldn't work for our design because we didn't want to run into a situation where the "player(s)" would run into the limits of the cutout slot and bind up the stepper motor. I had the idea of adding a limit switch to one of the sides of the slot; this way, we could detect when the servo ran into it (pressing it like a button), setting that position as zero. Then, since the distance to the other side (delta) was always the same, that delta could become a hard-coded value (in steps).
+
+![b2](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/assets/26750211/5b1ab199-73df-44bd-a77a-e1b849bee0ea)
 
 
- - painting/art
- - flippers
+## Images Of the complete project
+
+![front](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/assets/26750211/c20e5b7a-0b0e-4460-8771-d26843a533bc)
+![back](https://github.com/Zarci/ECE484_Individual_Pinball_Piece/assets/26750211/d4983d7d-a5e4-41a5-ac54-2d2dbc961ec8)
 
 ## Videos
  
